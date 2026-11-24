@@ -31,18 +31,13 @@ MATRIX_ITEM_IDS = set(MATRIX_ITEMS.keys())
 # Map recipe ID -> tech ID that unlocks it
 tech_data = load_tech_data()
 
-# Should be region (matrix type) -> set of location names
-location_name_groups: Dict[str, Set[str]] = {}
-
 def get_matrix_items_for_tech(tech) -> Set[int]:
     matrix_items = set(i for i in tech.get("Items", []) if i in MATRIX_ITEM_IDS)
 
     return matrix_items
 
-# Build the locations list
-locations: List[LocationDef] = []
-
-def create_locs(exclude_upgrades: bool, max_matrix_needed_id: int):
+def create_locs(exclude_upgrades: bool, max_matrix_needed_id: int) -> List[LocationDef]:
+    locations: List[LocationDef] = []
     max_matrix_id_allowed = next((id for id in MATRIX_ITEMS.keys() if id == max_matrix_needed_id), None)
 
     for tech in tech_data:
@@ -84,12 +79,8 @@ def create_locs(exclude_upgrades: bool, max_matrix_needed_id: int):
             progress_type=progress_type
         )
 
-        # Group location names by region
-        if region not in location_name_groups:
-            location_name_groups[region] = set()
-        location_name_groups[region].add(location_name)
-
         locations.append(location)
+    return locations
 
 
 
