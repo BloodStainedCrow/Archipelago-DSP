@@ -35,30 +35,24 @@ def get_required_techs_for_tech(tech_id: int, visited: Optional[Set[int]] = None
     if visited is None:
         visited = set()
     if tech_id in visited:
-        return set()
+        raise ValueError(f"Research prerequisite cycle at technology {tech_id}")
+    # visited is passed in so we explicitly don't want to mutate it, otherwise a tech with two
+    # dependencies, each with a common parent, would be detected as a cycle
+    visited = visited | {tech_id}
 
-    visited.add(tech_id)
-
-    tech = next((t for t in tech_data if t["ID"] == tech_id), None)
-    if not tech:
+    tech = next((tech for tech in tech_data if tech["ID"] == tech_id), None)
+    if tech is None:
         return set()
 
     required_techs = set()
-
-    # Check for items that the tech needs, and recursively find matrix items from producers
     for item_id in tech.get("Items", []):
-        # TODO: Currently this will always use the first recipe (which is hopefully the early game one)
-        recipe_to_use = min(item_to_recipes.get(item_id, []))
-        required_techs.add(recipe_to_tech[recipe_to_use])
-        recipe = next((r for r in recipe_data if r["ID"] == recipe_to_use), None)
-        # print(f"technology {tech["Name"]} requires item {item_id}, which requires recipe {recipe["Name"]}")
-            
-        for ingredient_id in recipe["Items"]:
-            required_techs.update(get_required_techs_to_craft_item(ingredient_id, not tech_id in techs_allowed_to_handcraft))
-        
-            
-
+        required_techs.update(get_required_techs_to_craft_item(
+            item_id, include_recipes_for_machines=tech_id not in techs_allowed_to_handcraft,
+        ))
+    for prerequisite in tech.get("PreTechs", []) + tech.get("PreTechsImplicit", []):
+        required_techs.update(get_required_techs_for_tech(prerequisite, visited))
     return required_techs
+
 
 def get_required_techs_to_craft_item(item_id: int, include_recipes_for_machines = True, visited: Optional[Set[int]] = None) -> Set[int]:
     if visited is None:
