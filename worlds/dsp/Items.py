@@ -1,7 +1,7 @@
 from BaseClasses import ItemClassification
 from typing import List, Optional, Set
 from .DSPDataLoader import load_tech_data
-from .Requirements import get_required_techs_for_tech
+from .Requirements import get_required_techs_to_craft_item, techs_allowed_to_handcraft
 from .Naming import item_name_from_tech_name, location_name_from_tech_name, get_progressive_tech_name, get_item_name_with_progressive
 import re
 
@@ -37,9 +37,20 @@ def get_progressive_tech_id(tech_id: int, tech_name: str) -> Optional[int]:
             # TODO: This assumes that upgrades will always increase the ids
             return min(techs_with_this_name) + PROGRESSIVE_ITEM_OFFSET
 
+def get_progression_techs() -> Set[int]:
+    required_techs: Set[int] = set()
+    for tech in tech_data:
+        if tech.get("IsHiddenTech") or tech["ID"] == 1:
+            continue
+        for item_id in tech.get("Items", []):
+            required_techs.update(get_required_techs_to_craft_item(
+                item_id, include_recipes_for_machines=tech["ID"] not in techs_allowed_to_handcraft,
+            ))
+    return required_techs
+
+
 def create_items(goal_tech_id: int, goal_tech: str, use_progressive: bool):
-    # FIXME: This needs to take in account the required items for all prereqs!
-    needed_techs_for_victory = get_required_techs_for_tech(goal_tech_id)
+    required_techs = get_progression_techs()
 
     for tech in tech_data:
         if tech.get("IsHiddenTech"):
@@ -57,7 +68,7 @@ def create_items(goal_tech_id: int, goal_tech: str, use_progressive: bool):
 
         classification = (
             ItemClassification.progression
-            if (tech_id in needed_techs_for_victory)
+            if (tech_id in required_techs)
             else ItemClassification.filler
         )
 
