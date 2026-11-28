@@ -1,7 +1,8 @@
-from worlds.AutoWorld import WebWorld, World
-from BaseClasses import Location, Item, Tutorial, MultiWorld, LocationProgressType
-from . import Items, Locations, Regions, Rules
+from worlds.AutoWorld import InvalidItemError, WebWorld, World
+from BaseClasses import Location, Item, Tutorial, MultiWorld, LocationProgressType, ItemClassification
+from . import Items, Locations, Options, Regions, Rules
 from .DSPDataLoader import load_tech_data
+from .Requirements import get_required_techs_for_tech
 tech_data = load_tech_data()
 
 class DSPItem(Item):
@@ -49,9 +50,24 @@ class DSPWorld(World):
                 region.locations.append(location)
     
     def create_item(self, name: str) -> DSPItem:
-        Items.create_items(goal_tech_id, goal_tech, self.options.progressive)
-        item: Items.ItemDef = next((item for item in Items.items if item.name == name), None)
-        return DSPItem(name, item.classification, item.id, self.player)
+        if name not in self.item_name_to_id:
+            raise InvalidItemError(f"Unknown Dyson Sphere Program item: {name}")
+
+        # Determine what tech IDs are required to see if this item should be marked as progression
+        goal = next(tech for tech in tech_data if tech["Name"] == self.options.goal_tech.value)
+        required_techs = get_required_techs_for_tech(goal["ID"])
+        required_item_ids = set(required_techs)
+        for tech in tech_data:
+            if tech["ID"] in required_techs:
+                progressive_id = Items.get_progressive_tech_id(tech["ID"], tech["Name"])
+                if progressive_id is not None:
+                    required_item_ids.add(progressive_id)
+
+        item_id = self.item_name_to_id[name]
+        classification = ItemClassification.filler
+        if item_id in required_item_ids or item_id >= Options.GOAL_ITEM_OFFSET:
+            classification = ItemClassification.progression
+        return DSPItem(name, classification, item_id, self.player)
     
     def set_rules(self):
         Rules.set_rules(self)
@@ -70,4 +86,4 @@ class DSPWorld(World):
             else:
                 for _ in range(item.count):
                     self.multiworld.itempool.append(DSPItem(item.name, item.classification, item.id, self.player))
-    
+
