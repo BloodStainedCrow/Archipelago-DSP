@@ -1,6 +1,6 @@
 from typing import TYPE_CHECKING, Iterable, Set, Mapping
 from worlds.generic.Rules import set_rule
-from .Requirements import get_required_techs_to_craft_item, techs_allowed_to_handcraft, techs_needed_to_exit_handcrafting
+from .Requirements import get_required_techs_for_tech, get_required_techs_to_craft_item, techs_allowed_to_handcraft, techs_needed_to_exit_handcrafting
 from .DSPDataLoader import load_tech_data, load_recipe_data
 from .Naming import item_name_from_tech_name, location_name_from_tech_name, get_item_name_with_progressive
 
@@ -56,7 +56,7 @@ def mapping_from_set(input_set: Set[tuple[str, int]]) -> Mapping[str, int]:
         mapping[tech_name] = tech_count
     return mapping
 
-def set_rules(dsp_world):
+def set_rules(dsp_world: "DSPWorld") -> None:
     player = dsp_world.player
     multiworld = dsp_world.multiworld
 
@@ -93,9 +93,13 @@ def set_rules(dsp_world):
         tech_name = tech["Name"]
         location_name = location_name_from_tech_name(tech_id, tech_name)
 
-        researches_needed = set(get_requires_technologies_to_research_with_item_ids(tech["Items"], tech_id in techs_allowed_to_handcraft, use_prog))
-        mapping = mapping_from_set(researches_needed)
-        # print(mapping)
-        # if len(researches_needed) > 0:
-        # FIXME: Ensure that all prereq locations are researchable
+        technologies = get_required_techs_for_tech(tech_id)
+        mapping = {}
+        for required_id in technologies:
+            required_tech = next(tech for tech in tech_data if tech["ID"] == required_id)
+            if use_prog:
+                name = get_item_name_with_progressive(required_id, required_tech["Name"])
+            else:
+                name = item_name_from_tech_name(required_id, required_tech["Name"])
+            mapping[name] = mapping.get(name, 0) + 1
         set_rule(multiworld.get_location(location_name, player), lambda state, mapping=mapping: state.has_all_counts(mapping, player))

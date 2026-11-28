@@ -5,7 +5,9 @@
     "IsHiddenTech": false,
     "Items": [],
     "UnlockRecipes": [],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1001,
@@ -19,7 +21,11 @@
       8,
       48
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1002,
@@ -33,7 +39,11 @@
       9,
       10
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1101,
@@ -47,7 +57,11 @@
       12,
       13
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1102,
@@ -61,7 +75,12 @@
       15,
       16
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1120,
+      1101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1103,
@@ -74,7 +93,12 @@
     "UnlockRecipes": [
       58
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1121,
+      1102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1104,
@@ -87,7 +111,11 @@
     "UnlockRecipes": [
       121
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1111,
@@ -99,7 +127,11 @@
     "UnlockRecipes": [
       18
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1112,
@@ -111,7 +143,11 @@
     "UnlockRecipes": [
       19
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1111
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1113,
@@ -123,7 +159,11 @@
     "UnlockRecipes": [
       20
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1112
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1114,
@@ -135,7 +175,11 @@
     "UnlockRecipes": [
       21
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1113
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1120,
@@ -148,7 +192,11 @@
       114,
       49
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1121,
@@ -162,7 +210,12 @@
       23,
       24
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1120,
+      1102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1122,
@@ -176,7 +229,11 @@
       25,
       54
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1121
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1123,
@@ -189,7 +246,11 @@
     "UnlockRecipes": [
       26
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1122
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1124,
@@ -202,7 +263,11 @@
     "UnlockRecipes": [
       27
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1123
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1125,
@@ -217,7 +282,11 @@
       28,
       29
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1124
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1126,
@@ -230,7 +299,11 @@
     "UnlockRecipes": [
       30
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1132
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1131,
@@ -243,7 +316,11 @@
       31,
       32
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1121
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1132,
@@ -257,7 +334,11 @@
       33,
       35
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1131
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1133,
@@ -272,7 +353,11 @@
       36,
       62
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1132
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1134,
@@ -286,7 +371,12 @@
       110,
       115
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1412,
+      1102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1141,
@@ -300,7 +390,12 @@
     "UnlockRecipes": [
       38
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1126,
+      1125
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1142,
@@ -315,7 +410,11 @@
       39,
       40
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1124
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1143,
@@ -329,7 +428,11 @@
     "UnlockRecipes": [
       104
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1142
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1144,
@@ -345,7 +448,11 @@
     "UnlockRecipes": [
       43
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1145
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1145,
@@ -359,7 +466,11 @@
       42,
       44
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1506
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1151,
@@ -372,7 +483,12 @@
       106,
       109
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1311,
+      1101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1152,
@@ -385,7 +501,12 @@
     "UnlockRecipes": [
       107
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1302,
+      1151
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1153,
@@ -399,7 +520,12 @@
     "UnlockRecipes": [
       108
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1152,
+      1132
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1201,
@@ -412,7 +538,11 @@
     "UnlockRecipes": [
       45
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1202,
@@ -427,7 +557,12 @@
     ],
     "UnlockFunctions": [
       7
-    ]
+    ],
+    "PreTechs": [
+      1201,
+      1302
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1203,
@@ -444,7 +579,12 @@
     ],
     "UnlockFunctions": [
       7
-    ]
+    ],
+    "PreTechs": [
+      1202,
+      1303
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1302,
@@ -456,7 +596,11 @@
     "UnlockRecipes": [
       51
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1311
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1303,
@@ -470,7 +614,12 @@
     "UnlockRecipes": [
       52
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1312,
+      1141
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1304,
@@ -486,7 +635,11 @@
     "UnlockRecipes": [
       119
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1303
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1305,
@@ -501,7 +654,12 @@
     "UnlockRecipes": [
       124
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1303,
+      1143
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1311,
@@ -513,7 +671,11 @@
     "UnlockRecipes": [
       53
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1312,
@@ -526,7 +688,12 @@
     "UnlockRecipes": [
       55
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1302,
+      1133
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1401,
@@ -540,7 +707,11 @@
       56,
       57
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1402,
@@ -554,7 +725,11 @@
       17,
       59
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1401
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1403,
@@ -569,7 +744,11 @@
       61,
       37
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1402
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1411,
@@ -583,7 +762,11 @@
     ],
     "UnlockFunctions": [
       37
-    ]
+    ],
+    "PreTechs": [
+      1401
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1412,
@@ -595,7 +778,11 @@
     "UnlockRecipes": [
       64
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1413,
@@ -608,7 +795,11 @@
     "UnlockRecipes": [
       65
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1411
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1414,
@@ -622,7 +813,11 @@
     "UnlockRecipes": [
       66
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1413
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1415,
@@ -634,7 +829,11 @@
     "UnlockRecipes": [
       112
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1411
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1416,
@@ -649,7 +848,13 @@
       113,
       41
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1134
+    ],
+    "PreTechsImplicit": [
+      1414
+    ]
   },
   {
     "ID": 1417,
@@ -664,7 +869,13 @@
     "UnlockRecipes": [
       116
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1141
+    ],
+    "PreTechsImplicit": [
+      1403
+    ]
   },
   {
     "ID": 1501,
@@ -676,7 +887,13 @@
     "UnlockRecipes": [
       67
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1402,
+      1002,
+      1201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1502,
@@ -690,7 +907,11 @@
       68,
       69
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1501
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1503,
@@ -704,7 +925,13 @@
       70,
       71
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1502
+    ],
+    "PreTechsImplicit": [
+      1711
+    ]
   },
   {
     "ID": 1504,
@@ -717,7 +944,11 @@
     "UnlockRecipes": [
       72
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1503
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1505,
@@ -732,6 +963,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       8
+    ],
+    "PreTechs": [
+      1504
+    ],
+    "PreTechsImplicit": [
+      1704
     ]
   },
   {
@@ -748,7 +985,11 @@
     "UnlockRecipes": [
       74
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1505
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1507,
@@ -764,7 +1005,11 @@
     "UnlockRecipes": [
       75
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1506
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1508,
@@ -776,7 +1021,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       99
-    ]
+    ],
+    "PreTechs": [
+      1507
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1511,
@@ -789,7 +1038,14 @@
     "UnlockRecipes": [
       76
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1403,
+      1501
+    ],
+    "PreTechsImplicit": [
+      1711
+    ]
   },
   {
     "ID": 1512,
@@ -803,7 +1059,12 @@
     "UnlockRecipes": [
       77
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1414,
+      1511
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1513,
@@ -816,7 +1077,13 @@
     "UnlockRecipes": [
       118
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1502
+    ],
+    "PreTechsImplicit": [
+      1711
+    ]
   },
   {
     "ID": 1521,
@@ -830,7 +1097,13 @@
       80,
       81
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1503
+    ],
+    "PreTechsImplicit": [
+      1132
+    ]
   },
   {
     "ID": 1522,
@@ -846,7 +1119,13 @@
       82,
       83
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1521
+    ],
+    "PreTechsImplicit": [
+      1303
+    ]
   },
   {
     "ID": 1523,
@@ -862,7 +1141,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       26
-    ]
+    ],
+    "PreTechs": [
+      1522
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1601,
@@ -877,7 +1160,11 @@
       85,
       86
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1602,
@@ -891,7 +1178,11 @@
       88,
       117
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1601
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1603,
@@ -906,7 +1197,13 @@
       90,
       91
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1602
+    ],
+    "PreTechsImplicit": [
+      1702
+    ]
   },
   {
     "ID": 1604,
@@ -921,7 +1218,14 @@
       93,
       94
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1603
+    ],
+    "PreTechsImplicit": [
+      1113,
+      3701
+    ]
   },
   {
     "ID": 1605,
@@ -936,7 +1240,14 @@
       95,
       96
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1604,
+      1414
+    ],
+    "PreTechsImplicit": [
+      1114
+    ]
   },
   {
     "ID": 1606,
@@ -950,7 +1261,12 @@
     "UnlockRecipes": [
       111
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1605,
+      1512
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1607,
@@ -965,7 +1281,13 @@
       120,
       160
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1603
+    ],
+    "PreTechsImplicit": [
+      1711
+    ]
   },
   {
     "ID": 1608,
@@ -981,6 +1303,12 @@
     ],
     "UnlockFunctions": [
       32
+    ],
+    "PreTechs": [
+      1602
+    ],
+    "PreTechsImplicit": [
+      1702
     ]
   },
   {
@@ -993,7 +1321,11 @@
     "UnlockRecipes": [
       97
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1702,
@@ -1006,7 +1338,11 @@
     "UnlockRecipes": [
       98
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1701
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1703,
@@ -1020,7 +1356,11 @@
       99,
       100
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1702
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1704,
@@ -1035,7 +1375,12 @@
       101,
       78
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1143,
+      1703
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1705,
@@ -1050,7 +1395,12 @@
       102,
       79
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1303,
+      1704
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1711,
@@ -1065,7 +1415,11 @@
     ],
     "UnlockFunctions": [
       42
-    ]
+    ],
+    "PreTechs": [
+      1702
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1712,
@@ -1079,7 +1433,13 @@
     "UnlockRecipes": [
       73
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1711
+    ],
+    "PreTechsImplicit": [
+      1521
+    ]
   },
   {
     "ID": 1801,
@@ -1092,7 +1452,13 @@
       125,
       136
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": [
+      1401
+    ]
   },
   {
     "ID": 1802,
@@ -1104,7 +1470,11 @@
     "UnlockRecipes": [
       133
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1401
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1803,
@@ -1117,7 +1487,11 @@
     "UnlockRecipes": [
       134
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1123
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1804,
@@ -1132,7 +1506,11 @@
     "UnlockRecipes": [
       135
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1125
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1805,
@@ -1144,7 +1522,11 @@
     "UnlockRecipes": [
       105
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1806,
@@ -1157,7 +1539,14 @@
       129,
       144
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1805,
+      1801
+    ],
+    "PreTechsImplicit": [
+      1802
+    ]
   },
   {
     "ID": 1807,
@@ -1171,7 +1560,13 @@
       127,
       139
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1806
+    ],
+    "PreTechsImplicit": [
+      1702
+    ]
   },
   {
     "ID": 1808,
@@ -1184,7 +1579,13 @@
     "UnlockRecipes": [
       131
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1806
+    ],
+    "PreTechsImplicit": [
+      1101
+    ]
   },
   {
     "ID": 1809,
@@ -1198,7 +1599,13 @@
       126,
       132
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1807
+    ],
+    "PreTechsImplicit": [
+      1703
+    ]
   },
   {
     "ID": 1810,
@@ -1212,7 +1619,13 @@
       130,
       158
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1806
+    ],
+    "PreTechsImplicit": [
+      1302
+    ]
   },
   {
     "ID": 1811,
@@ -1229,7 +1642,13 @@
       142,
       157
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1809
+    ],
+    "PreTechsImplicit": [
+      1126
+    ]
   },
   {
     "ID": 1812,
@@ -1242,7 +1661,13 @@
     "UnlockRecipes": [
       137
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1801
+    ],
+    "PreTechsImplicit": [
+      1413
+    ]
   },
   {
     "ID": 1813,
@@ -1256,7 +1681,13 @@
     "UnlockRecipes": [
       138
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1812
+    ],
+    "PreTechsImplicit": [
+      1414
+    ]
   },
   {
     "ID": 1814,
@@ -1269,7 +1700,13 @@
     "UnlockRecipes": [
       140
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1807
+    ],
+    "PreTechsImplicit": [
+      1413
+    ]
   },
   {
     "ID": 1815,
@@ -1283,7 +1720,13 @@
     "UnlockRecipes": [
       145
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1814
+    ],
+    "PreTechsImplicit": [
+      1113
+    ]
   },
   {
     "ID": 1816,
@@ -1298,7 +1741,13 @@
     "UnlockRecipes": [
       141
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1815
+    ],
+    "PreTechsImplicit": [
+      1414
+    ]
   },
   {
     "ID": 1817,
@@ -1314,7 +1763,13 @@
     "UnlockRecipes": [
       146
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1816
+    ],
+    "PreTechsImplicit": [
+      1143
+    ]
   },
   {
     "ID": 1818,
@@ -1330,7 +1785,12 @@
     "UnlockRecipes": [
       143
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1145,
+      1811
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1819,
@@ -1345,6 +1805,12 @@
     "UnlockFunctions": [
       77,
       78
+    ],
+    "PreTechs": [
+      1826
+    ],
+    "PreTechsImplicit": [
+      1101
     ]
   },
   {
@@ -1358,7 +1824,13 @@
     "UnlockRecipes": [
       148
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1819
+    ],
+    "PreTechsImplicit": [
+      1502
+    ]
   },
   {
     "ID": 1821,
@@ -1372,7 +1844,13 @@
     "UnlockRecipes": [
       149
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1819
+    ],
+    "PreTechsImplicit": [
+      1703
+    ]
   },
   {
     "ID": 1822,
@@ -1390,7 +1868,12 @@
     "UnlockFunctions": [
       79,
       80
-    ]
+    ],
+    "PreTechs": [
+      1809,
+      1820
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1823,
@@ -1406,7 +1889,12 @@
     "UnlockRecipes": [
       151
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1822,
+      1821
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1824,
@@ -1420,7 +1908,11 @@
     "UnlockRecipes": [
       159
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1810
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1826,
@@ -1432,7 +1924,12 @@
     "UnlockRecipes": [
       152
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1801,
+      1805
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1901,
@@ -1444,7 +1941,11 @@
     "UnlockRecipes": [
       153
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1312
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1902,
@@ -1456,7 +1957,11 @@
     "UnlockRecipes": [
       154
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1203
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1903,
@@ -1468,7 +1973,11 @@
     "UnlockRecipes": [
       155
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1417
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 1904,
@@ -1480,7 +1989,11 @@
     "UnlockRecipes": [
       156
     ],
-    "UnlockFunctions": []
+    "UnlockFunctions": [],
+    "PreTechs": [
+      1145
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2101,
@@ -1495,7 +2008,9 @@
       6,
       81,
       82
-    ]
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2102,
@@ -1511,7 +2026,11 @@
       81,
       82,
       83
-    ]
+    ],
+    "PreTechs": [
+      2101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2103,
@@ -1528,7 +2047,11 @@
       81,
       82,
       83
-    ]
+    ],
+    "PreTechs": [
+      2102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2104,
@@ -1546,7 +2069,11 @@
       81,
       82,
       83
-    ]
+    ],
+    "PreTechs": [
+      2103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2105,
@@ -1565,7 +2092,11 @@
       81,
       82,
       83
-    ]
+    ],
+    "PreTechs": [
+      2104
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2106,
@@ -1579,7 +2110,11 @@
       6,
       81,
       83
-    ]
+    ],
+    "PreTechs": [
+      2105
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2201,
@@ -1591,6 +2126,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1604,6 +2143,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2201
+    ],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1617,6 +2162,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2202
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1631,6 +2182,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2203
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1645,6 +2202,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2204
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -1660,6 +2223,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2205
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -1675,6 +2244,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2206
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -1691,6 +2266,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       3
+    ],
+    "PreTechs": [
+      2207
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1704,6 +2285,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       5
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1717,6 +2302,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       5
+    ],
+    "PreTechs": [
+      2301
+    ],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1732,6 +2323,12 @@
     "UnlockFunctions": [
       5,
       33
+    ],
+    "PreTechs": [
+      2302
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1748,6 +2345,12 @@
       5,
       32,
       33
+    ],
+    "PreTechs": [
+      2303
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1763,6 +2366,12 @@
     "UnlockFunctions": [
       5,
       33
+    ],
+    "PreTechs": [
+      2304
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -1780,6 +2389,12 @@
     "UnlockFunctions": [
       5,
       33
+    ],
+    "PreTechs": [
+      2305
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1793,7 +2408,11 @@
     "UnlockFunctions": [
       38,
       32
-    ]
+    ],
+    "PreTechs": [
+      2306
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2401,
@@ -1805,6 +2424,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       1
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1818,6 +2441,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       1
+    ],
+    "PreTechs": [
+      2401
+    ],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1831,6 +2460,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       9
+    ],
+    "PreTechs": [
+      2402
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1845,6 +2480,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       1
+    ],
+    "PreTechs": [
+      2403
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -1860,6 +2501,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       1
+    ],
+    "PreTechs": [
+      2404
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -1876,6 +2523,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       9
+    ],
+    "PreTechs": [
+      2405
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1888,6 +2541,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       1
+    ],
+    "PreTechs": [
+      2406
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1902,6 +2561,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1915,6 +2578,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [
+      2501
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -1929,6 +2598,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [
+      2502
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -1943,6 +2618,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [
+      2503
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -1959,6 +2640,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [
+      2504
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1971,6 +2658,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       2
+    ],
+    "PreTechs": [
+      2505
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -1983,6 +2676,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -1996,6 +2693,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [
+      2601
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -2010,6 +2713,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [
+      2602
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -2025,6 +2734,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [
+      2603
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -2041,6 +2756,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [
+      2604
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -2053,6 +2774,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       10
+    ],
+    "PreTechs": [
+      2605
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -2065,6 +2792,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       28
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -2077,6 +2808,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       28
+    ],
+    "PreTechs": [
+      2701
+    ],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -2090,6 +2827,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       28
+    ],
+    "PreTechs": [
+      2702
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -2104,6 +2847,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       28
+    ],
+    "PreTechs": [
+      2703
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -2119,6 +2868,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       28
+    ],
+    "PreTechs": [
+      2704
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -2133,6 +2888,10 @@
       75,
       65,
       66
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1001
     ]
   },
   {
@@ -2147,6 +2906,12 @@
     "UnlockFunctions": [
       65,
       66
+    ],
+    "PreTechs": [
+      2801
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -2163,6 +2928,12 @@
       65,
       66,
       86
+    ],
+    "PreTechs": [
+      2802
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -2179,7 +2950,11 @@
     "UnlockFunctions": [
       65,
       66
-    ]
+    ],
+    "PreTechs": [
+      2803
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2805,
@@ -2196,6 +2971,12 @@
     "UnlockFunctions": [
       65,
       66
+    ],
+    "PreTechs": [
+      2804
+    ],
+    "PreTechsImplicit": [
+      2104
     ]
   },
   {
@@ -2209,6 +2990,12 @@
     "UnlockFunctions": [
       65,
       66
+    ],
+    "PreTechs": [
+      2805
+    ],
+    "PreTechsImplicit": [
+      2105
     ]
   },
   {
@@ -2221,7 +3008,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       66
-    ]
+    ],
+    "PreTechs": [
+      2806
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2901,
@@ -2234,6 +3025,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       4
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -2247,6 +3042,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       4
+    ],
+    "PreTechs": [
+      2901
+    ],
+    "PreTechsImplicit": [
+      2102
     ]
   },
   {
@@ -2261,6 +3062,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       11
+    ],
+    "PreTechs": [
+      2902
+    ],
+    "PreTechsImplicit": [
+      2103
     ]
   },
   {
@@ -2275,6 +3082,13 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       4
+    ],
+    "PreTechs": [
+      2903
+    ],
+    "PreTechsImplicit": [
+      2104,
+      1704
     ]
   },
   {
@@ -2290,7 +3104,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       27
-    ]
+    ],
+    "PreTechs": [
+      2904
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2906,
@@ -2302,7 +3120,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       27
-    ]
+    ],
+    "PreTechs": [
+      2905
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2951,
@@ -2314,6 +3136,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -2327,7 +3153,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
-    ]
+    ],
+    "PreTechs": [
+      2951
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2953,
@@ -2341,7 +3171,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
-    ]
+    ],
+    "PreTechs": [
+      2952
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2954,
@@ -2356,7 +3190,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
-    ]
+    ],
+    "PreTechs": [
+      2953
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2955,
@@ -2372,7 +3210,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
-    ]
+    ],
+    "PreTechs": [
+      2954
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 2956,
@@ -2384,7 +3226,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       76
-    ]
+    ],
+    "PreTechs": [
+      2955
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3101,
@@ -2398,6 +3244,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1503
     ]
   },
   {
@@ -2412,7 +3262,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
-    ]
+    ],
+    "PreTechs": [
+      3101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3103,
@@ -2426,7 +3280,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
-    ]
+    ],
+    "PreTechs": [
+      3102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3104,
@@ -2441,7 +3299,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
-    ]
+    ],
+    "PreTechs": [
+      3103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3105,
@@ -2456,7 +3318,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
-    ]
+    ],
+    "PreTechs": [
+      3104
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3106,
@@ -2471,7 +3337,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       12
-    ]
+    ],
+    "PreTechs": [
+      3105
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4201,
@@ -2487,6 +3357,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1522
     ]
   },
   {
@@ -2503,7 +3377,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
-    ]
+    ],
+    "PreTechs": [
+      4201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4203,
@@ -2519,7 +3397,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
-    ]
+    ],
+    "PreTechs": [
+      4202
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4204,
@@ -2535,7 +3417,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
-    ]
+    ],
+    "PreTechs": [
+      4203
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4205,
@@ -2551,7 +3437,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
-    ]
+    ],
+    "PreTechs": [
+      4204
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4206,
@@ -2567,7 +3457,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       43
-    ]
+    ],
+    "PreTechs": [
+      4205
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3201,
@@ -2581,6 +3475,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1504
     ]
   },
   {
@@ -2595,7 +3493,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3203,
@@ -2609,7 +3511,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3202
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3204,
@@ -2624,7 +3530,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3203
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3205,
@@ -2639,7 +3549,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3204
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3206,
@@ -2655,7 +3569,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3205
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3207,
@@ -2671,7 +3589,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3206
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3208,
@@ -2683,7 +3605,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       13
-    ]
+    ],
+    "PreTechs": [
+      3207
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3301,
@@ -2697,6 +3623,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       14
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1607
     ]
   },
   {
@@ -2711,7 +3641,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       14
-    ]
+    ],
+    "PreTechs": [
+      3301
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3303,
@@ -2725,7 +3659,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       14
-    ]
+    ],
+    "PreTechs": [
+      3302
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3304,
@@ -2739,7 +3677,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       14
-    ]
+    ],
+    "PreTechs": [
+      3303
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3305,
@@ -2753,7 +3695,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       14
-    ]
+    ],
+    "PreTechs": [
+      3304
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3306,
@@ -2768,6 +3714,12 @@
     "UnlockFunctions": [
       39,
       40
+    ],
+    "PreTechs": [
+      3305
+    ],
+    "PreTechsImplicit": [
+      1607
     ]
   },
   {
@@ -2782,6 +3734,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       39
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1607
     ]
   },
   {
@@ -2796,7 +3752,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       41
-    ]
+    ],
+    "PreTechs": [
+      3311
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3313,
@@ -2810,7 +3770,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       39
-    ]
+    ],
+    "PreTechs": [
+      3312
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3314,
@@ -2824,7 +3788,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       41
-    ]
+    ],
+    "PreTechs": [
+      3313
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3315,
@@ -2838,7 +3806,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       39
-    ]
+    ],
+    "PreTechs": [
+      3314
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3316,
@@ -2853,6 +3825,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       40
+    ],
+    "PreTechs": [
+      3315
+    ],
+    "PreTechsImplicit": [
+      1607
     ]
   },
   {
@@ -2866,6 +3844,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       36
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1608
     ]
   },
   {
@@ -2880,7 +3862,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       36
-    ]
+    ],
+    "PreTechs": [
+      4001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4003,
@@ -2894,7 +3880,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       36
-    ]
+    ],
+    "PreTechs": [
+      4002
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4004,
@@ -2909,7 +3899,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       36
-    ]
+    ],
+    "PreTechs": [
+      4003
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4005,
@@ -2925,7 +3919,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       36
-    ]
+    ],
+    "PreTechs": [
+      4004
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3401,
@@ -2940,6 +3938,10 @@
     "UnlockFunctions": [
       15,
       34
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1604
     ]
   },
   {
@@ -2955,7 +3957,11 @@
     "UnlockFunctions": [
       15,
       34
-    ]
+    ],
+    "PreTechs": [
+      3401
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3403,
@@ -2971,6 +3977,12 @@
       15,
       34,
       16
+    ],
+    "PreTechs": [
+      3402
+    ],
+    "PreTechsImplicit": [
+      1605
     ]
   },
   {
@@ -2989,6 +4001,12 @@
       34,
       16,
       17
+    ],
+    "PreTechs": [
+      3403
+    ],
+    "PreTechsImplicit": [
+      2904
     ]
   },
   {
@@ -3007,7 +4025,11 @@
       15,
       34,
       16
-    ]
+    ],
+    "PreTechs": [
+      3404
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3406,
@@ -3025,7 +4047,11 @@
       15,
       34,
       16
-    ]
+    ],
+    "PreTechs": [
+      3405
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3407,
@@ -3039,7 +4065,11 @@
       15,
       34,
       16
-    ]
+    ],
+    "PreTechs": [
+      3406
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3501,
@@ -3054,6 +4084,10 @@
     "UnlockFunctions": [
       35,
       18
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1604
     ]
   },
   {
@@ -3069,7 +4103,11 @@
     "UnlockFunctions": [
       35,
       18
-    ]
+    ],
+    "PreTechs": [
+      3501
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3503,
@@ -3085,6 +4123,12 @@
       35,
       18,
       19
+    ],
+    "PreTechs": [
+      3502
+    ],
+    "PreTechsImplicit": [
+      1605
     ]
   },
   {
@@ -3101,7 +4145,11 @@
       35,
       18,
       19
-    ]
+    ],
+    "PreTechs": [
+      3503
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3505,
@@ -3118,7 +4166,11 @@
       35,
       18,
       19
-    ]
+    ],
+    "PreTechs": [
+      3504
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3506,
@@ -3135,7 +4187,11 @@
       35,
       18,
       19
-    ]
+    ],
+    "PreTechs": [
+      3505
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3507,
@@ -3153,7 +4209,11 @@
       35,
       18,
       19
-    ]
+    ],
+    "PreTechs": [
+      3506
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3508,
@@ -3170,7 +4230,11 @@
     "UnlockFunctions": [
       18,
       19
-    ]
+    ],
+    "PreTechs": [
+      3507
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3509,
@@ -3185,7 +4249,11 @@
       19,
       30,
       31
-    ]
+    ],
+    "PreTechs": [
+      3508
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3510,
@@ -3200,7 +4268,11 @@
       19,
       30,
       31
-    ]
+    ],
+    "PreTechs": [
+      3509
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3801,
@@ -3212,6 +4284,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       29
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      3508
     ]
   },
   {
@@ -3224,6 +4300,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       29
+    ],
+    "PreTechs": [
+      3801
+    ],
+    "PreTechsImplicit": [
+      3509
     ]
   },
   {
@@ -3236,6 +4318,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       29
+    ],
+    "PreTechs": [
+      3802
+    ],
+    "PreTechsImplicit": [
+      3510
     ]
   },
   {
@@ -3251,6 +4339,10 @@
       20,
       21,
       85
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1001
     ]
   },
   {
@@ -3267,7 +4359,11 @@
       20,
       21,
       85
-    ]
+    ],
+    "PreTechs": [
+      3601
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3603,
@@ -3284,7 +4380,11 @@
       20,
       21,
       85
-    ]
+    ],
+    "PreTechs": [
+      3602
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3604,
@@ -3301,7 +4401,11 @@
       20,
       21,
       85
-    ]
+    ],
+    "PreTechs": [
+      3603
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3605,
@@ -3319,7 +4423,11 @@
       20,
       21,
       85
-    ]
+    ],
+    "PreTechs": [
+      3604
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3606,
@@ -3333,7 +4441,11 @@
       20,
       21,
       85
-    ]
+    ],
+    "PreTechs": [
+      3605
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3701,
@@ -3346,6 +4458,10 @@
     "UnlockFunctions": [
       24,
       25
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1601
     ]
   },
   {
@@ -3359,7 +4475,11 @@
     "UnlockFunctions": [
       24,
       25
-    ]
+    ],
+    "PreTechs": [
+      3701
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3703,
@@ -3373,7 +4493,11 @@
     "UnlockFunctions": [
       24,
       25
-    ]
+    ],
+    "PreTechs": [
+      3702
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3704,
@@ -3388,7 +4512,11 @@
     "UnlockFunctions": [
       24,
       25
-    ]
+    ],
+    "PreTechs": [
+      3703
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3705,
@@ -3403,7 +4531,11 @@
     "UnlockFunctions": [
       24,
       25
-    ]
+    ],
+    "PreTechs": [
+      3704
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3706,
@@ -3419,7 +4551,11 @@
     "UnlockFunctions": [
       24,
       25
-    ]
+    ],
+    "PreTechs": [
+      3705
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3901,
@@ -3431,6 +4567,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       22
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1312
     ]
   },
   {
@@ -3443,7 +4583,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       22
-    ]
+    ],
+    "PreTechs": [
+      3901
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3903,
@@ -3455,7 +4599,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       22
-    ]
+    ],
+    "PreTechs": [
+      3902
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 3904,
@@ -3467,7 +4615,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       22
-    ]
+    ],
+    "PreTechs": [
+      3903
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4101,
@@ -3479,7 +4631,9 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       23
-    ]
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4102,
@@ -3491,7 +4645,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       23
-    ]
+    ],
+    "PreTechs": [
+      4101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 4103,
@@ -3505,6 +4663,12 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       23
+    ],
+    "PreTechs": [
+      4102
+    ],
+    "PreTechsImplicit": [
+      2902
     ]
   },
   {
@@ -3520,7 +4684,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       23
-    ]
+    ],
+    "PreTechs": [
+      4103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5001,
@@ -3532,6 +4700,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1801
     ]
   },
   {
@@ -3545,7 +4717,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
-    ]
+    ],
+    "PreTechs": [
+      5001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5003,
@@ -3559,7 +4735,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
-    ]
+    ],
+    "PreTechs": [
+      5002
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5004,
@@ -3574,7 +4754,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
-    ]
+    ],
+    "PreTechs": [
+      5003
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5005,
@@ -3590,7 +4774,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
-    ]
+    ],
+    "PreTechs": [
+      5004
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5006,
@@ -3602,7 +4790,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       61
-    ]
+    ],
+    "PreTechs": [
+      5005
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5101,
@@ -3614,6 +4806,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1801
     ]
   },
   {
@@ -3627,7 +4823,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
-    ]
+    ],
+    "PreTechs": [
+      5101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5103,
@@ -3641,7 +4841,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
-    ]
+    ],
+    "PreTechs": [
+      5102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5104,
@@ -3656,7 +4860,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
-    ]
+    ],
+    "PreTechs": [
+      5103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5105,
@@ -3672,7 +4880,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
-    ]
+    ],
+    "PreTechs": [
+      5104
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5106,
@@ -3684,7 +4896,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       62
-    ]
+    ],
+    "PreTechs": [
+      5105
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5201,
@@ -3696,6 +4912,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1802
     ]
   },
   {
@@ -3709,7 +4929,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
-    ]
+    ],
+    "PreTechs": [
+      5201
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5203,
@@ -3723,7 +4947,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
-    ]
+    ],
+    "PreTechs": [
+      5202
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5204,
@@ -3738,7 +4966,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
-    ]
+    ],
+    "PreTechs": [
+      5203
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5205,
@@ -3754,7 +4986,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
-    ]
+    ],
+    "PreTechs": [
+      5204
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5206,
@@ -3766,7 +5002,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       63
-    ]
+    ],
+    "PreTechs": [
+      5205
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5301,
@@ -3779,6 +5019,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       67
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1819
     ]
   },
   {
@@ -3793,7 +5037,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       67
-    ]
+    ],
+    "PreTechs": [
+      5301
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5303,
@@ -3809,7 +5057,11 @@
     "UnlockFunctions": [
       67,
       71
-    ]
+    ],
+    "PreTechs": [
+      5302
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5304,
@@ -3826,7 +5078,11 @@
     "UnlockFunctions": [
       67,
       71
-    ]
+    ],
+    "PreTechs": [
+      5303
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5305,
@@ -3839,7 +5095,11 @@
     "UnlockFunctions": [
       67,
       71
-    ]
+    ],
+    "PreTechs": [
+      5304
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5401,
@@ -3852,6 +5112,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       68
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1819
     ]
   },
   {
@@ -3866,7 +5130,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       68
-    ]
+    ],
+    "PreTechs": [
+      5401
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5403,
@@ -3882,7 +5150,11 @@
     "UnlockFunctions": [
       68,
       72
-    ]
+    ],
+    "PreTechs": [
+      5402
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5404,
@@ -3899,7 +5171,11 @@
     "UnlockFunctions": [
       68,
       72
-    ]
+    ],
+    "PreTechs": [
+      5403
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5405,
@@ -3912,7 +5188,11 @@
     "UnlockFunctions": [
       68,
       72
-    ]
+    ],
+    "PreTechs": [
+      5404
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5601,
@@ -3925,6 +5205,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       69
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1819
     ]
   },
   {
@@ -3939,7 +5223,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       69
-    ]
+    ],
+    "PreTechs": [
+      5601
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5603,
@@ -3955,7 +5243,11 @@
     "UnlockFunctions": [
       69,
       73
-    ]
+    ],
+    "PreTechs": [
+      5602
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5604,
@@ -3972,7 +5264,11 @@
     "UnlockFunctions": [
       69,
       73
-    ]
+    ],
+    "PreTechs": [
+      5603
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5605,
@@ -3985,7 +5281,11 @@
     "UnlockFunctions": [
       69,
       73
-    ]
+    ],
+    "PreTechs": [
+      5604
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5701,
@@ -3999,6 +5299,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       74
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1809
     ]
   },
   {
@@ -4013,7 +5317,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       74
-    ]
+    ],
+    "PreTechs": [
+      5701
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5703,
@@ -4028,7 +5336,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       74
-    ]
+    ],
+    "PreTechs": [
+      5702
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5704,
@@ -4044,7 +5356,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       74
-    ]
+    ],
+    "PreTechs": [
+      5703
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5705,
@@ -4056,7 +5372,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       74
-    ]
+    ],
+    "PreTechs": [
+      5704
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5801,
@@ -4069,6 +5389,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       78
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1819
     ]
   },
   {
@@ -4083,7 +5407,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       78
-    ]
+    ],
+    "PreTechs": [
+      5801
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5803,
@@ -4098,7 +5426,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       77
-    ]
+    ],
+    "PreTechs": [
+      5802
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5804,
@@ -4113,7 +5445,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       78
-    ]
+    ],
+    "PreTechs": [
+      5803
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5805,
@@ -4129,7 +5465,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       77
-    ]
+    ],
+    "PreTechs": [
+      5804
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5806,
@@ -4141,7 +5481,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       77
-    ]
+    ],
+    "PreTechs": [
+      5805
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5807,
@@ -4153,7 +5497,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       77
-    ]
+    ],
+    "PreTechs": [
+      5806
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5901,
@@ -4168,6 +5516,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       80
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1822
     ]
   },
   {
@@ -4183,7 +5535,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       80
-    ]
+    ],
+    "PreTechs": [
+      5901
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5903,
@@ -4198,7 +5554,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       79
-    ]
+    ],
+    "PreTechs": [
+      5902
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5904,
@@ -4214,7 +5574,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       79
-    ]
+    ],
+    "PreTechs": [
+      5903
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5905,
@@ -4230,7 +5594,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       79
-    ]
+    ],
+    "PreTechs": [
+      5904
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5906,
@@ -4242,7 +5610,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       79
-    ]
+    ],
+    "PreTechs": [
+      5905
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 5907,
@@ -4254,7 +5626,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       79
-    ]
+    ],
+    "PreTechs": [
+      5906
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6001,
@@ -4266,6 +5642,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      2101
     ]
   },
   {
@@ -4279,7 +5659,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
-    ]
+    ],
+    "PreTechs": [
+      6001
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6003,
@@ -4293,7 +5677,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
-    ]
+    ],
+    "PreTechs": [
+      6002
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6004,
@@ -4308,7 +5696,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
-    ]
+    ],
+    "PreTechs": [
+      6003
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6005,
@@ -4324,7 +5716,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
-    ]
+    ],
+    "PreTechs": [
+      6004
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6006,
@@ -4336,7 +5732,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       84
-    ]
+    ],
+    "PreTechs": [
+      6005
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6101,
@@ -4349,6 +5749,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
+    ],
+    "PreTechs": [],
+    "PreTechsImplicit": [
+      1810
     ]
   },
   {
@@ -4362,7 +5766,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
-    ]
+    ],
+    "PreTechs": [
+      6101
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6103,
@@ -4376,7 +5784,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
-    ]
+    ],
+    "PreTechs": [
+      6102
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6104,
@@ -4391,7 +5803,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
-    ]
+    ],
+    "PreTechs": [
+      6103
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6105,
@@ -4407,7 +5823,11 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
-    ]
+    ],
+    "PreTechs": [
+      6104
+    ],
+    "PreTechsImplicit": []
   },
   {
     "ID": 6106,
@@ -4419,6 +5839,10 @@
     "UnlockRecipes": [],
     "UnlockFunctions": [
       64
-    ]
+    ],
+    "PreTechs": [
+      6105
+    ],
+    "PreTechsImplicit": []
   }
 ]
