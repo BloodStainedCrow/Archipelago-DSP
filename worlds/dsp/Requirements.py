@@ -27,6 +27,7 @@ items_needed_for_item = {
 }
 
 techs_needed_for_item = {
+    1208: {1506}, # Dirac Inversion Mechanism unlocks photon generation.
     1003: { 2901, 2902 }, # Silicon Ore requires interplanetary flight (TODO: Maybe make adjustable?)
     1004: { 2901, 2902 }, # Titanium Ore requires interplanetary flight (TODO: Maybe make adjustable?)
 }
