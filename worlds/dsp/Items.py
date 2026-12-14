@@ -26,9 +26,6 @@ class ItemDef:
 # Load tech data
 tech_data = load_tech_data()
 
-# Build items
-items: List[ItemDef] = []
-
 def get_progressive_tech_id(tech_id: int, tech_name: str) -> Optional[int]:
         techs_with_this_name = [tech["ID"] for tech in tech_data if tech["Name"] == tech_name]
         if len(techs_with_this_name) == 1:
@@ -37,7 +34,8 @@ def get_progressive_tech_id(tech_id: int, tech_name: str) -> Optional[int]:
             # TODO: This assumes that upgrades will always increase the ids
             return min(techs_with_this_name) + PROGRESSIVE_ITEM_OFFSET
 
-def create_items(goal_tech_id: int, goal_tech: str, use_progressive: bool):
+def create_items(goal_tech_id: int, goal_tech: str, use_progressive: bool) -> List[ItemDef]:
+    items: List[ItemDef] = []
     # FIXME: This needs to take in account the required items for all prereqs!
     needed_techs_for_victory = get_required_techs_for_tech(goal_tech_id)
 
@@ -93,6 +91,7 @@ def create_items(goal_tech_id: int, goal_tech: str, use_progressive: bool):
         progressive_group=None
     )
     items.append(goal_item)
+    return items
 
 def get_potential_item_set() -> Set[tuple[str, int]]:
     items = set()

@@ -39,11 +39,11 @@ class DSPWorld(World):
         
     def create_regions(self):
         Regions.create_regions(self)
-        Locations.create_locs(self.options.exclude_upgrade_locs, self.options.max_matrix_needed)
+        locations = Locations.create_locs(self.options.exclude_upgrade_locs, self.options.max_matrix_needed)
         
         # Add locations into regions
         for region in self.multiworld.get_regions(self.player):
-            for loc in [location for location in Locations.locations if location.region == region.name]:
+            for loc in [location for location in locations if location.region == region.name]:
                 location = DSPLocation(player=self.player, name=loc.name, address=loc.id, parent=region)
                 location.progress_type = loc.progress_type
                 region.locations.append(location)
@@ -61,8 +61,8 @@ class DSPWorld(World):
     def create_items(self) -> None:
         goal_tech_id = next((t["ID"] for t in tech_data if t.get("Name") == self.options.goal_tech), None)
         goal_tech = next((t["Name"] for t in tech_data if t.get("ID") == goal_tech_id), None)
-        Items.create_items(goal_tech_id, goal_tech, self.options.progressive)
-        for item in Items.items:
+        items = Items.create_items(goal_tech_id, goal_tech, self.options.progressive)
+        for item in items:
             prefill_loc = None
             if item.prefill_location:
                 prefill_loc = self.get_location(item.prefill_location)
@@ -70,4 +70,3 @@ class DSPWorld(World):
             else:
                 for _ in range(item.count):
                     self.multiworld.itempool.append(DSPItem(item.name, item.classification, item.id, self.player))
-    
