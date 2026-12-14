@@ -24,6 +24,7 @@ items_needed_for_item = {
     1208: { 2208, 1501, 2311 }, # Critical Photon requires Ray Reciever, Solar Sail and EM-Rail Ejector
     1000: { 2306 }, # Water requires Water Pump
     1007: { 2307 }, # Raw Oil requires Oil Extractor
+    2207: { 2206 }, # Dismantling a fully charged accumulator yields a charged accumulator item.
 }
 
 techs_needed_for_item = {
