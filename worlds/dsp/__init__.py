@@ -70,3 +70,9 @@ class DSPWorld(World):
             else:
                 for _ in range(item.count):
                     self.multiworld.itempool.append(DSPItem(item.name, item.classification, item.id, self.player))
+
+    def fill_slot_data(self):
+        return {
+            "free_samples": self.options.free_samples.value,
+            "free_sample_buildings_only": bool(self.options.free_sample_buildings_only),
+        }
