@@ -57,9 +57,27 @@ class UseProgressive(Toggle):
     
     default = True
 
+class FreeSamples(Choice):
+    """Extra items from newly unlocked recipes. Existing vanilla technology awards are retained."""
+
+    display_name = "Free Samples"
+    option_none = 0
+    option_single_craft = 1
+    option_half_stack = 2
+    option_stack = 3
+    default = option_none
+
+class FreeSampleBuildingsOnly(Toggle):
+    """Limit free samples to buildings, belts, and other placeable items."""
+
+    display_name = "Free Samples: Buildings Only"
+    default = True
+
 @dataclass
 class DSPOptions(PerGameCommonOptions):
     goal_tech: GoalTech
     exclude_upgrade_locs: ExcludeUpgradeLocs
     max_matrix_needed: MaxMatrixNeeded
     progressive: UseProgressive
+    free_samples: FreeSamples
+    free_sample_buildings_only: FreeSampleBuildingsOnly
