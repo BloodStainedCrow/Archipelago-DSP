@@ -1,0 +1,365 @@
+[
+  {
+    "id": 1,
+    "name": "Milestone: First Flight",
+    "determinator": "MST_FlyDistance",
+    "parameters": []
+  },
+  {
+    "id": 2,
+    "name": "Milestone: Cosmic Exploration",
+    "determinator": "MST_FirstLandAnotherPlanet",
+    "parameters": []
+  },
+  {
+    "id": 3,
+    "name": "Milestone: Warp Travel",
+    "determinator": "MST_StarTravelDistance",
+    "parameters": []
+  },
+  {
+    "id": 4,
+    "name": "Milestone: Fire Ice",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1011,
+      1
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Milestone: Kimberlite Ore",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1012,
+      1
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Milestone: Fractal Silicon",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1013,
+      1
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Milestone: Grating Crystal",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1014,
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Milestone: Stalagmite Crystal",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1015,
+      1
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Milestone: Unipolar Magnet",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1016,
+      2
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Milestone: Organic Crystal",
+    "determinator": "MST_MiningVein",
+    "parameters": [
+      1117,
+      1
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Milestone: Electromagnetic Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6001,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Milestone: Energy Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6002,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Milestone: Structure Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6003,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Milestone: Information Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6004,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Milestone: Gravity Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6005,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Milestone: Universe Matrix",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      6006,
+      1,
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Milestone: Processor",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1303,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Milestone: Casimir Crystal",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1126,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Milestone: Strange Matter",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1127,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Milestone: Quantum Chip",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1305,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Milestone: Critical Photon",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1208,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Milestone: Antimatter",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1122,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Milestone: Automation",
+    "determinator": "MST_PlanningBelt",
+    "parameters": []
+  },
+  {
+    "id": 24,
+    "name": "Milestone: Planetary Logistics",
+    "determinator": "MST_DroneDelivery",
+    "parameters": []
+  },
+  {
+    "id": 25,
+    "name": "Milestone: Interstellar Logistics",
+    "determinator": "MST_ShipDelivery",
+    "parameters": []
+  },
+  {
+    "id": 26,
+    "name": "Milestone: Orbital Collector",
+    "determinator": "MST_OnBuild",
+    "parameters": [
+      2105,
+      1
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Milestone: Wind Power",
+    "determinator": "MST_OnBuild",
+    "parameters": [
+      2203,
+      0
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Milestone: Thermal Power",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2204,
+      3
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Milestone: Fusion Power",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2211,
+      0
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Milestone: Power Storage",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2206,
+      1
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Milestone: Energy Exchanger",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2209,
+      0
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Milestone: Artificial Star",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2210,
+      2
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Milestone: Chemical Plant",
+    "determinator": "MST_OnBuild",
+    "parameters": [
+      2309,
+      0
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Milestone: Blueprint",
+    "determinator": "MST_UseBlueprint",
+    "parameters": []
+  },
+  {
+    "id": 35,
+    "name": "Milestone: Fluid Encapsulation",
+    "determinator": "MST_TankStorageCount",
+    "parameters": [
+      1
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Milestone: Reclamation",
+    "determinator": "MST_UseFoundation",
+    "parameters": []
+  },
+  {
+    "id": 37,
+    "name": "Milestone: Deuterium",
+    "determinator": "MST_ItemFirstProduction",
+    "parameters": [
+      1121,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Milestone: Solar Panel",
+    "determinator": "MST_OnBuild",
+    "parameters": [
+      2205,
+      2
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Milestone: Solar Sail",
+    "determinator": "MST_SolarSailCount",
+    "parameters": [
+      1000
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Milestone: Ray Receiver",
+    "determinator": "MST_PowerComponentWork",
+    "parameters": [
+      2208,
+      0
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Milestone: Rocket Launch",
+    "determinator": "MST_LaunchRocket",
+    "parameters": []
+  },
+  {
+    "id": 42,
+    "name": "Milestone: Dyson Sphere Cell",
+    "determinator": "MST_ItemProduction",
+    "parameters": [
+      11903,
+      1,
+      2
+    ]
+  }
+]

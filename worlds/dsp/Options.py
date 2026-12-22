@@ -57,9 +57,17 @@ class UseProgressive(Toggle):
     
     default = True
 
+class MilestoneLocations(Toggle):
+    """Add basic engineering milestones as checks and supply drops as filler."""
+
+    display_name = "Milestone Locations"
+    default = False
+
+
 @dataclass
 class DSPOptions(PerGameCommonOptions):
     goal_tech: GoalTech
     exclude_upgrade_locs: ExcludeUpgradeLocs
     max_matrix_needed: MaxMatrixNeeded
     progressive: UseProgressive
+    milestone_locations: MilestoneLocations
